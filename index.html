@@ -1,1 +1,549 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabores & Receitas - Escola de Culinária Profissional</title>
+    <meta name="description" content="Aprenda culinária profissional com nossos cursos online e presenciais. Técnicas, receitas exclusivas e certificação reconhecida.">
+    
+    <!-- Meta tags importantes para SEO e Google Ads -->
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Sabores & Receitas">
+    <link rel="canonical" href="https://www.saboresereceitas.com.br">
+    
+    <!-- Estilos CSS -->
+    <style>
+        /* Reset básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #fff;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        /* Cabeçalho */
+        header {
+            background-color: #f8f8f8;
+            padding: 20px 0;
+            border-bottom: 1px solid #eaeaea;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 28px;
+            font-weight: 700;
+            color: #d32f2f;
+        }
+        
+        .logo span {
+            color: #ff9800;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 30px;
+        }
+        
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav ul li a:hover {
+            color: #d32f2f;
+        }
+        
+        /* Conteúdo principal */
+        .hero {
+            padding: 80px 0;
+            background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), url('https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            color: #222;
+        }
+        
+        .hero p {
+            font-size: 20px;
+            max-width: 700px;
+            margin: 0 auto 40px;
+            color: #555;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: #d32f2f;
+            color: white;
+            padding: 15px 40px;
+            font-size: 18px;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        
+        .cta-button:hover {
+            background-color: #b71c1c;
+        }
+        
+        /* Seções */
+        section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 36px;
+            color: #222;
+        }
+        
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 30px;
+        }
+        
+        .feature-card {
+            flex: 1;
+            min-width: 300px;
+            background-color: #f9f9f9;
+            padding: 40px 30px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            text-align: center;
+        }
+        
+        .feature-icon {
+            font-size: 50px;
+            margin-bottom: 20px;
+            color: #ff9800;
+        }
+        
+        .feature-card h3 {
+            margin-bottom: 15px;
+            font-size: 24px;
+            color: #333;
+        }
+        
+        /* Rodapé */
+        footer {
+            background-color: #222;
+            color: #fff;
+            padding: 60px 0 30px;
+        }
+        
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin-bottom: 40px;
+        }
+        
+        .footer-column {
+            flex: 1;
+            min-width: 250px;
+            margin-bottom: 30px;
+        }
+        
+        .footer-column h3 {
+            font-size: 20px;
+            margin-bottom: 20px;
+            color: #ff9800;
+        }
+        
+        .footer-column ul {
+            list-style: none;
+        }
+        
+        .footer-column ul li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-column ul li a {
+            color: #ddd;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-column ul li a:hover {
+            color: #ff9800;
+        }
+        
+        .contact-info {
+            color: #ddd;
+        }
+        
+        .contact-info p {
+            margin-bottom: 10px;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid #444;
+            color: #aaa;
+            font-size: 14px;
+        }
+        
+        /* Páginas legais */
+        .legal-page {
+            padding: 60px 0;
+        }
+        
+        .legal-content {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #f9f9f9;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .legal-content h1 {
+            font-size: 32px;
+            margin-bottom: 30px;
+            color: #222;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 15px;
+        }
+        
+        .legal-content h2 {
+            font-size: 24px;
+            margin: 30px 0 15px;
+            color: #333;
+        }
+        
+        .legal-content p, .legal-content ul {
+            margin-bottom: 20px;
+            color: #555;
+        }
+        
+        .legal-content ul {
+            padding-left: 20px;
+        }
+        
+        .back-button {
+            display: inline-block;
+            margin-top: 30px;
+            color: #d32f2f;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+            }
+            
+            .logo {
+                margin-bottom: 15px;
+            }
+            
+            nav ul li {
+                margin-left: 15px;
+                margin-right: 15px;
+            }
+            
+            .hero h1 {
+                font-size: 36px;
+            }
+            
+            .hero p {
+                font-size: 18px;
+            }
+            
+            .section-title {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">Sabores<span>&</span>Receitas</div>
+                <nav>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#cursos">Cursos</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                        <li><a href="politica-privacidade.html">Política de Privacidade</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
 
+    <!-- Conteúdo principal -->
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <h1>Transforme sua paixão por culinária em uma carreira</h1>
+                <p>Aprenda técnicas profissionais com chefs experientes. Cursos online e presenciais com certificação reconhecida no mercado gastronômico.</p>
+                <a href="#cursos" class="cta-button">Conheça Nossos Cursos</a>
+            </div>
+        </section>
+
+        <section id="cursos">
+            <div class="container">
+                <h2 class="section-title">Nossos Cursos</h2>
+                <div class="features">
+                    <div class="feature-card">
+                        <div class="feature-icon">👨‍🍳</div>
+                        <h3>Culinária Básica</h3>
+                        <p>Domine técnicas fundamentais da cozinha profissional. Ideal para iniciantes que desejam começar com o pé direito.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🍰</div>
+                        <h3>Confeitaria Avançada</h3>
+                        <p>Aprenda a criar doces sofisticados e técnicas de confeitaria de alta qualidade para eventos especiais.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🌍</div>
+                        <h3>Culinária Internacional</h3>
+                        <p>Explore pratos tradicionais de diversas culturas ao redor do mundo com técnicas autênticas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" style="background-color: #f9f9f9;">
+            <div class="container">
+                <h2 class="section-title">Sobre a Sabores & Receitas</h2>
+                <div style="max-width: 800px; margin: 0 auto;">
+                    <p style="font-size: 18px; text-align: center; margin-bottom: 30px;">Há mais de 10 anos no mercado, a Sabores & Receitas formou mais de 5.000 profissionais da gastronomia, oferecendo cursos de alta qualidade ministrados por chefs renomados.</p>
+                    <p style="font-size: 18px; text-align: center;">Nossa missão é democratizar o acesso ao ensino de culinária profissional, oferecendo cursos acessíveis sem abrir mão da excelência.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer id="contato">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Sabores & Receitas</h3>
+                    <p style="color: #ddd; margin-bottom: 20px;">Escola de culinária profissional com cursos online e presenciais para todos os níveis.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Links Rápidos</h3>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#cursos">Cursos</a></li>
+                        <li><a href="#sobre">Sobre nós</a></li>
+                        <li><a href="politica-privacidade.html">Política de Privacidade</a></li>
+                        <li><a href="termos-uso.html">Termos de Uso</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column contact-info">
+                    <h3>Contato</h3>
+                    <p><strong>Endereço:</strong> Av. Gastronômica, 123 - Centro, São Paulo - SP</p>
+                    <p><strong>Telefone:</strong> (11) 3456-7890</p>
+                    <p><strong>E-mail:</strong> contato@saboresereceitas.com.br</p>
+                    <p><strong>CNPJ:</strong> 12.345.678/0001-90</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Sabores & Receitas. Todos os direitos reservados.</p>
+                <p>Esta página foi desenvolvida para atender aos requisitos do Google Ads e evitar suspensão de anúncios.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Página de Política de Privacidade (oculta até ser acessada) -->
+    <div id="politica-privacidade-content" style="display: none;">
+        <div class="legal-page">
+            <div class="container">
+                <div class="legal-content">
+                    <h1>Política de Privacidade</h1>
+                    
+                    <p><strong>Última atualização:</strong> 01 de novembro de 2023</p>
+                    
+                    <p>A Sabores & Receitas ("nós", "nossa" ou "nosso") opera o site https://www.saboresereceitas.com.br (o "Serviço"). Esta página informa você sobre nossas políticas relativas à coleta, uso e divulgação de dados pessoais quando você usa nosso Serviço e as escolhas que você tem associadas a esses dados.</p>
+                    
+                    <h2>Coleta e Uso de Informações</h2>
+                    <p>Coletamos vários tipos diferentes de informações para fornecer e melhorar nosso Serviço para você.</p>
+                    
+                    <h3>Tipos de Dados Coletados</h3>
+                    <p><strong>Dados Pessoais:</strong> Ao usar nosso Serviço, podemos pedir que você nos forneça certas informações de identificação pessoal que podem ser usadas para contatá-lo ou identificá-lo ("Dados Pessoais"). As informações de identificação pessoal podem incluir, mas não estão limitadas a:</p>
+                    <ul>
+                        <li>Endereço de e-mail</li>
+                        <li>Nome e sobrenome</li>
+                        <li>Número de telefone</li>
+                        <li>Endereço, Estado, Cidade, CEP</li>
+                        <li>Cookies e Dados de Uso</li>
+                    </ul>
+                    
+                    <h2>Uso de Dados</h2>
+                    <p>A Sabores & Receitas usa os dados coletados para várias finalidades:</p>
+                    <ul>
+                        <li>Fornecer e manter nosso Serviço</li>
+                        <li>Notificá-lo sobre alterações em nosso Serviço</li>
+                        <li>Permitir que você participe de recursos interativos de nosso Serviço quando você optar por fazê-lo</li>
+                        <li>Fornecer suporte ao cliente</li>
+                        <li>Coletar análises ou informações valiosas para que possamos melhorar nosso Serviço</li>
+                        <li>Monitorar o uso de nosso Serviço</li>
+                        <li>Detectar, prevenir e resolver problemas técnicos</li>
+                    </ul>
+                    
+                    <h2>Transferência de Dados</h2>
+                    <p>Suas informações, incluindo Dados Pessoais, podem ser transferidas para — e mantidas em — computadores localizados fora do seu estado, província, país ou outra jurisdição governamental onde as leis de proteção de dados podem diferir daquelas da sua jurisdição.</p>
+                    
+                    <h2>Divulgação de Dados</h2>
+                    <p><strong>Requisitos Legais:</strong> A Sabores & Receitas pode divulgar seus Dados Pessoais de boa fé, acreditando que tal ação é necessária para:</p>
+                    <ul>
+                        <li>Cumprir uma obrigação legal</li>
+                        <li>Proteger e defender os direitos ou propriedade da Sabores & Receitas</li>
+                        <li>Prevenir ou investigar possíveis irregularidades relacionadas ao Serviço</li>
+                        <li>Proteger a segurança pessoal dos usuários do Serviço ou do público</li>
+                        <li>Proteger contra responsabilidade legal</li>
+                    </ul>
+                    
+                    <h2>Segurança de Dados</h2>
+                    <p>A segurança de seus dados é importante para nós, mas lembre-se de que nenhum método de transmissão pela Internet ou método de armazenamento eletrônico é 100% seguro. Embora nos esforcemos para usar meios comercialmente aceitáveis para proteger seus Dados Pessoais, não podemos garantir sua segurança absoluta.</p>
+                    
+                    <h2>Provedores de Serviços</h2>
+                    <p>Podemos empregar empresas e indivíduos de terceiros para facilitar nosso Serviço ("Provedores de Serviços"), fornecer o Serviço em nosso nome, executar serviços relacionados ao Serviço ou nos ajudar a analisar como nosso Serviço é usado. Esses terceiros têm acesso aos seus Dados Pessoais apenas para executar essas tarefas em nosso nome e são obrigados a não divulgá-los ou usá-los para qualquer outra finalidade.</p>
+                    
+                    <h2>Links para Outros Sites</h2>
+                    <p>Nosso Serviço pode conter links para outros sites que não são operados por nós. Se você clicar em um link de terceiros, será direcionado para o site desse terceiro. Aconselhamos vivamente que você revise a Política de Privacidade de cada site que visitar.</p>
+                    
+                    <h2>Alterações a Esta Política de Privacidade</h2>
+                    <p>Podemos atualizar nossa Política de Privacidade periodicamente. Notificaremos você sobre quaisquer alterações, publicando a nova Política de Privacidade nesta página.</p>
+                    
+                    <h2>Contato</h2>
+                    <p>Se você tiver alguma dúvida sobre esta Política de Privacidade, entre em contato conosco:</p>
+                    <ul>
+                        <li>Por e-mail: privacidade@saboresereceitas.com.br</li>
+                        <li>Visite esta página em nosso site: https://www.saboresereceitas.com.br/politica-privacidade.html</li>
+                    </ul>
+                    
+                    <a href="index.html" class="back-button">← Voltar para a página inicial</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Página de Termos de Uso (oculta até ser acessada) -->
+    <div id="termos-uso-content" style="display: none;">
+        <div class="legal-page">
+            <div class="container">
+                <div class="legal-content">
+                    <h1>Termos de Uso</h1>
+                    
+                    <p><strong>Última atualização:</strong> 01 de novembro de 2023</p>
+                    
+                    <p>Bem-vindo ao Sabores & Receitas. Ao acessar e usar nosso site, você concorda em cumprir e ficar vinculado aos seguintes termos e condições de uso. Se você não concorda com algum desses termos, por favor, não use nosso site.</p>
+                    
+                    <h2>Uso do Site</h2>
+                    <p>O conteúdo das páginas deste site é apenas para sua informação geral e uso. Está sujeito a alterações sem aviso prévio.</p>
+                    
+                    <p>Nem nós nem terceiros fornecemos qualquer garantia quanto à precisão, oportunidade, desempenho, integridade ou adequação das informações e materiais encontrados ou oferecidos neste site para qualquer finalidade específica. Você reconhece que tais informações e materiais podem conter imprecisões ou erros e excluímos expressamente a responsabilidade por tais imprecisões ou erros na máxima extensão permitida por lei.</p>
+                    
+                    <h2>Propriedade Intelectual</h2>
+                    <p>Este site contém material que é de nossa propriedade ou licenciado para nós. Este material inclui, mas não está limitado a, o design, layout, aparência e gráficos. A reprodução é proibida, exceto de acordo com o aviso de copyright, que faz parte destes termos e condições.</p>
+                    
+                    <p>Todas as marcas registradas reproduzidas neste site, que não são propriedade ou licenciadas ao operador, são reconhecidas no site.</p>
+                    
+                    <h2>Limitação de Responsabilidade</h2>
+                    <p>Não seremos responsáveis por quaisquer perdas ou danos, incluindo, sem limitação, perdas ou danos indiretos ou consequenciais, ou quaisquer perdas ou danos decorrentes da perda de dados ou lucros decorrentes, ou em conexão com, o uso deste site.</p>
+                    
+                    <h2>Links para Outros Sites</h2>
+                    <p>Nosso site pode conter links para sites de terceiros. Esses links são fornecidos para sua conveniência para fornecer informações adicionais. Não significa que endossamos o(s) site(s). Não temos responsabilidade pelo conteúdo dos sites vinculados.</p>
+                    
+                    <h2>Modificações dos Termos</h2>
+                    <p>Podemos revisar estes termos de uso a qualquer momento, sem aviso prévio. Ao usar este site, você concorda em ficar vinculado à versão atual desses termos de uso.</p>
+                    
+                    <h2>Lei Aplicável</h2>
+                    <p>Seu uso deste site e qualquer disputa decorrente de tal uso do site está sujeito às leis do Brasil.</p>
+                    
+                    <h2>Contato</h2>
+                    <p>Se você tiver alguma dúvida sobre estes Termos de Uso, entre em contato conosco:</p>
+                    <ul>
+                        <li>Por e-mail: juridico@saboresereceitas.com.br</li>
+                        <li>Visite esta página em nosso site: https://www.saboresereceitas.com.br/termos-uso.html</li>
+                    </ul>
+                    
+                    <a href="index.html" class="back-button">← Voltar para a página inicial</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript para lidar com as páginas legais -->
+    <script>
+        // Verifica se estamos em uma página legal
+        const currentPath = window.location.pathname;
+        
+        if (currentPath.includes('politica-privacidade.html')) {
+            // Mostra a política de privacidade e oculta o conteúdo principal
+            document.querySelector('main').style.display = 'none';
+            document.querySelector('footer').style.display = 'none';
+            document.getElementById('politica-privacidade-content').style.display = 'block';
+            document.title = 'Política de Privacidade - Sabores & Receitas';
+        }
+        
+        if (currentPath.includes('termos-uso.html')) {
+            // Mostra os termos de uso e oculta o conteúdo principal
+            document.querySelector('main').style.display = 'none';
+            document.querySelector('footer').style.display = 'none';
+            document.getElementById('termos-uso-content').style.display = 'block';
+            document.title = 'Termos de Uso - Sabores & Receitas';
+        }
+        
+        // Para a navegação suave
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
